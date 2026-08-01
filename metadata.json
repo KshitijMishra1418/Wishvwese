@@ -1,0 +1,11 @@
+{
+  "name": "WishVerse",
+  "description": "AI-powered wish-based platform connecting user desires directly with verified providers and sellers. Don't Search. Just Wish.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
